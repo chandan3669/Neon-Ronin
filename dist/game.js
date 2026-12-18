@@ -41,7 +41,7 @@ function mixReadout(){
  $('mixTest').disabled=!sound||!Synth.mix.fx;
 }
 async function copyChallenge(){
- const url=new URL(localCopy?'https://neon-ronin-kairo-86.edgyatlas256.chatgpt.site/':location.href);url.search=endless?'?mode=endless':'';url.hash='';
+ const url=new URL(localCopy?'https://neon-ronin-vert.vercel.app/':location.href);url.search=endless?'?mode=endless':'';url.hash='';
  const name=endless?'Endless ('+day+' UTC)':'Campaign';
  const challenge='I scored '+run.score.toLocaleString('en-US')+' in Neon Ronin '+name+' and ran '+run.meters+' m. Can you beat me? '+url.href;
  const button=$('share').querySelector('span'),field=$('challenge');

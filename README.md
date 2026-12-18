@@ -1,7 +1,7 @@
 # Neon Ronin (ネオン浪人)
 
-[![Play Online](https://img.shields.io/badge/Play-Online-00f0ff?style=for-the-badge)](https://neon-ronin-kairo-86.edgyatlas256.chatgpt.site/)
-[![Android APK](https://img.shields.io/badge/Download-Android%20APK-3ddc84?style=for-the-badge&logo=android&logoColor=white)](https://neon-ronin-kairo-86.edgyatlas256.chatgpt.site/Neon-Ronin.apk)
+[![Play Online](https://img.shields.io/badge/Play-Online-00f0ff?style=for-the-badge)](https://neon-ronin-vert.vercel.app/)
+[![Android APK](https://img.shields.io/badge/Download-Android%20APK-3ddc84?style=for-the-badge&logo=android&logoColor=white)](https://neon-ronin-vert.vercel.app/Neon-Ronin.apk)
 
 A fast-paced **2D cyberpunk rooftop runner** built with zero external runtime dependencies using HTML5 Canvas, vanilla JavaScript, and the Web Audio API. Double-jump across rain-soaked neon rooftops, slash through drones and red gates, deflect a gunship's missiles, and activate Overdrive.
 
