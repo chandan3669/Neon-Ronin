@@ -1,0 +1,21 @@
+{
+  "id": "./",
+  "name": "Neon Ronin",
+  "short_name": "Neon Ronin",
+  "description": "A 2D rooftop runner with three sectors, a gunship boss and a daily Endless course.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#050923",
+  "theme_color": "#050923",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    { "src": "ronin-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "ronin-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "ronin-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Endless mode", "url": "./?mode=endless", "icons": [{ "src": "ronin-192.png", "sizes": "192x192" }] }
+  ]
+}

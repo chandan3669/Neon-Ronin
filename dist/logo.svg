@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 600 275" fill-rule="evenodd">
+<defs>
+ <linearGradient id="ice" x1="0%" y1="0%" x2="0%" y2="100%">
+  <stop offset="0" stop-color="#fff"/><stop offset=".62" stop-color="#f6feff"/><stop offset="1" stop-color="#d3f5ff"/>
+ </linearGradient>
+ <linearGradient id="fire" x1="0%" y1="0%" x2="0%" y2="100%">
+  <stop offset="0" stop-color="#ff497f"/><stop offset=".5" stop-color="#ff2265"/><stop offset="1" stop-color="#fd0956"/>
+ </linearGradient>
+ <pattern id="tv" patternUnits="userSpaceOnUse" width="8" height="4"><path fill="#0c052c" opacity=".085" d="M0 3h8v1H0z"/></pattern>
+ <path id="n" d="M0 112V0H35L86 59V0H120V112H86L34 52V112Z"/>
+ <path id="o" d="M0 23L23 0H122V90L100 112H0ZM36 35L36 83H78L86 75V29H42Z"/>
+ <g id="neon">
+  <use xlink:href="#n"/>
+  <path transform="translate(130)" d="M0 112V0H109L100 28H35V43H99L91 68H35V84H109L99 112Z"/>
+  <use xlink:href="#o" transform="translate(247)"/>
+  <use xlink:href="#n" transform="translate(379)"/>
+ </g>
+ <g id="ronin">
+  <path d="M0 112V0H110V53L88 74H81L111 112H69L43 77H35V112ZM35 27V51H69L76 44V27Z"/>
+  <use xlink:href="#o" transform="translate(119) scale(.9 1)"/>
+  <use xlink:href="#n" transform="translate(238) scale(.9 1)"/>
+  <path d="M355 0H390V112H355Z"/>
+  <use xlink:href="#n" transform="translate(399) scale(.9 1)"/>
+ </g>
+ <clipPath id="cuts"><path d="M-90 0H550V78H-90ZM-90 82H550V112H-90Z"/></clipPath>
+ <clipPath id="fine"><path d="M-90 78H550V82H-90Z"/></clipPath>
+ <g id="a"><use xlink:href="#neon" clip-path="url(#cuts)"/><use xlink:href="#neon" clip-path="url(#fine)" x="-6"/></g>
+ <g id="b"><use xlink:href="#ronin" clip-path="url(#cuts)"/><use xlink:href="#ronin" clip-path="url(#fine)" x="7"/></g>
+</defs>
+<g transform="matrix(1 0 -.19 1 72 10)">
+ <g>
+  <use xlink:href="#a" x="-4" y="6" fill="#0c2346"/>
+  <use xlink:href="#a" x="3" y="-1" fill="#f61a6a"/>
+  <use xlink:href="#a" x="-3" y="2.6" fill="#18e6ff"/>
+  <use xlink:href="#a" fill="url(#ice)"/>
+  <use xlink:href="#a" fill="url(#tv)"/>
+  <path fill="#f4fdff" d="M-23 16H8V19H-23ZM-11 24H23V25H-11ZM-21 78H5V81H-21ZM488 92H523V95H488ZM500 98H510V100H500ZM119 100H139V102H119Z"/>
+  <path fill="#1af3ff" d="M-30 17h5v2h-5zM0 117h55v2H0zM232 81h74v1h-74zM489 3h25v2h-25Z"/>
+ </g>
+ <g transform="translate(-3 124)">
+  <use xlink:href="#b" x="-4" y="6" fill="#460430"/>
+  <use xlink:href="#b" x="2.5" y="2.5" fill="#26c9e3"/>
+  <use xlink:href="#b" x="-2" y="3" fill="#b40958"/>
+  <use xlink:href="#b" fill="url(#fire)"/>
+  <use xlink:href="#b" fill="url(#tv)"/>
+  <path fill="#ff2364" d="M-24 38H12V42H-24ZM-10 34H0V36H-10ZM-19 100H7V102H-19ZM21 78H41V79H21ZM490 78H535V82H490ZM522 87H530V89H522ZM127 111H187V116H127ZM67 119H146V121H67ZM319 112H421V114H319Z"/>
+  <path fill="#35e9fa" d="M-6 46H11V48H-6ZM493 43H518V44H493ZM447 115H507V116H447ZM-4 117H19V119H-4Z"/>
+  <path fill="#fe105d" d="M171 120H224V121H171ZM387 115H404V118H387ZM-4 126H56V127H-4ZM104 113H160V114H104Z"/>
+ </g>
+</g>
+</svg>
